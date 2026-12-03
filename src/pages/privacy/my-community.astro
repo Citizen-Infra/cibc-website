@@ -81,8 +81,7 @@ const permissions = [
       <p>
         <strong>Other community services</strong> — the scheduling tool
         (<code>avails.citizeninfra.org</code>), the listening-room service, and a
-        database that stores community sessions. These are read-only requests for
-        content to display. They do not receive your identity.
+        database that stores community sessions. Requests for public scheduling polls, listening rooms, and sessions are read-only and do not carry your identity. When you are signed in and request private-community polls, the scheduling tool receives a short-lived Community Admin identity token to verify your membership.
       </p>
       <p>
         That is the complete list. The extension makes no other outbound request during
