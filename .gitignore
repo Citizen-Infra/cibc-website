@@ -12,3 +12,6 @@ dist/
 .impeccable/review/
 .impeccable/mocks/
 .impeccable/surfaces/
+
+# Process notes are private; they live in the CIBC brain
+docs/process-notes.md
