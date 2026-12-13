@@ -37,6 +37,8 @@ Supporting type uses the foundation's 20–22px-equivalent range, body 22–24px
 
 `/privacy/my-community` renders the extension policy required by its Chrome Web Store listing. The source of truth remains `my-community/docs/privacy-policy.md`; policy-content changes must be coordinated there. The Open Index rebuild changes presentation and table accessibility, not that policy's text or date.
 
+`/privacy/groups` and `/terms/groups` render the policy and terms of Citizen Infra Groups, the group host at groups.citizeninfra.org, which links to them. Their source of truth is `docs/privacy-policy.md` and `docs/terms.md` in Citizen-Infra/group-host-deploy; change both together.
+
 ## Assets and licences
 
 The site supplies 16/32px favicons, a 180px Apple touch icon, and a 1200×630 social-preview PNG, with OG/Twitter metadata on both pages. Source and notices: [`assets/brand/README.md`](assets/brand/README.md).
