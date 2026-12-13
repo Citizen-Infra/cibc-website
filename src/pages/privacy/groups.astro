@@ -1,0 +1,154 @@
+---
+// The Citizen Infra Groups privacy policy, linked from the group host at
+// groups.citizeninfra.org (its PRIVACY_POLICY_URL). Source of truth is
+// Citizen-Infra/group-host-deploy docs/privacy-policy.md; this is the
+// published rendering, and the two must be updated together.
+import Base from '../../layouts/Base.astro';
+import SiteHeader from '../../components/SiteHeader.astro';
+import SiteFooter from '../../components/SiteFooter.astro';
+---
+<Base
+  title="Privacy Policy — Citizen Infra Groups"
+  description="What the Citizen Infra Groups host keeps, what it publishes, and who can see what."
+  path="/privacy/groups"
+>
+  <SiteHeader />
+  <main class="band" id="main">
+    <div class="wrap prose">
+      <h1>Privacy Policy — Citizen Infra Groups</h1>
+      <p class="updated">Last updated: 13 December 2026</p>
+
+      <p>
+        Citizen Infra Groups is a group host run by the Citizen Infrastructure
+        Builders Club at <code>groups.citizeninfra.org</code>. It holds groups on the
+        AT Protocol network, the network Bluesky is built on. A group is an account
+        of its own, run by its members rather than by one person. Members keep their
+        own accounts, on their own servers.
+      </p>
+      <p>
+        This policy describes what the host keeps, what it publishes, and who can see
+        what. It runs the open-source group-host software, so every statement here can
+        be checked against its code.
+      </p>
+
+      <h2>What is public</h2>
+      <p>
+        A group's public profile and public records are public. They are published to
+        the AT Protocol network, where relays and apps, including Bluesky, copy and
+        show them. This is how the network works. Deleting a group or a record removes
+        it from the host, but it can't recall copies others have already taken.
+      </p>
+      <p>
+        A group's handle, such as <code>ourgroup.groups.citizeninfra.org</code>, is
+        public. By default, a group's description and settings are public too, unless
+        the group chooses to keep them to its members.
+      </p>
+
+      <h2>What stays private</h2>
+      <p>
+        A group's private spaces are readable only by the people the group's rules
+        allow. Who belongs to a group, and in which roles, is kept in one of these
+        private spaces.
+      </p>
+      <p>
+        What a member writes in a group's private space is kept in their own account,
+        on their own server, not on this host. The host keeps an index of it, so the
+        group can read it, and forgets that index entry when the member leaves or is
+        removed.
+      </p>
+
+      <h2>What the host keeps</h2>
+      <p>To run a group, the host keeps:</p>
+      <ul>
+        <li>the group's account, its keys and its address;</li>
+        <li>its public records and files, and its private spaces' rules and index;</li>
+        <li>requests to join, until they are decided, and invitations;</li>
+        <li>the apps and AI tools members have connected to the group, and what each may do;</li>
+        <li>app passwords, stored only as a one-way fingerprint, never in readable form;</li>
+        <li>moderation records: reports, appeals and labels, who made them, and a record when someone is removed from a group, with who removed them.</li>
+      </ul>
+      <p>
+        When someone leaves a group, nothing about their leaving is kept. To let a
+        group be started, the host keeps who redeemed each invite code.
+      </p>
+
+      <h2>Signing in</h2>
+      <p>
+        You sign in to the console with your own AT Protocol account, such as a
+        Bluesky account. The host uses that sign-in only to know who you are. It does
+        not keep your account's tokens, and it never sees your password. It keeps you
+        signed in with a cookie on your browser.
+      </p>
+
+      <h2>Logs and usage counts</h2>
+      <p>
+        The host logs each request it answers: what was asked for, whether it worked,
+        and how long it took. These lines don't include your IP address. The host
+        keeps them for at most 30 days, so its operators can fix problems.
+      </p>
+      <p>
+        It also counts its requests by day and by kind, without recording who made
+        them.
+      </p>
+      <p>
+        To stop any one caller from overloading the host, it counts recent requests by
+        IP address, account or token. It keeps those counts in memory only, for at
+        most a day.
+      </p>
+
+      <h2>Where it runs</h2>
+      <p>
+        The host runs on Railway, in its EU West region (Amsterdam, the Netherlands).
+        Railway stores the host's data and the logs it writes, and may log incoming
+        connections itself. Its DNS is with Cloudflare, which does not see the traffic.
+      </p>
+
+      <h2>Who can see it</h2>
+      <p>
+        The host's operators can read its logs and usage counts, and everything the
+        host stores, as anyone running a server can. They look only to keep the host
+        running, to deal with reports about whole groups or the host, or when the law
+        requires it.
+      </p>
+      <p>
+        Each group moderates itself: its own moderators see the reports and appeals
+        made in that group.
+      </p>
+
+      <h2>What we do not do</h2>
+      <ul>
+        <li>No analytics, tracking or advertising.</li>
+        <li>We do not sell, rent or share your information.</li>
+        <li>We do not build a profile of you.</li>
+      </ul>
+
+      <h2>Deleting</h2>
+      <p>
+        A group's stewards can delete the group. The host then deletes everything it
+        kept for that group. What members wrote in the group's spaces stays in their
+        own accounts.
+      </p>
+      <p>
+        To leave a group, use the console. To ask about anything else the host keeps
+        about you, email hello@citizeninfra.org.
+      </p>
+
+      <h2>Changes</h2>
+      <p>
+        This policy will be updated when the host's behaviour changes. The date at the
+        top shows the latest revision.
+      </p>
+
+      <h2>Contact</h2>
+      <p>
+        Questions about this policy: <strong>hello@citizeninfra.org</strong>
+      </p>
+      <p>
+        Terms of service: <a href="/terms/groups">Terms of Service — Citizen Infra Groups</a>
+      </p>
+
+      <p><a class="back-link" href="/">← Citizen Infrastructure Builders Club</a></p>
+    </div>
+  </main>
+  <SiteFooter />
+</Base>

@@ -124,6 +124,17 @@ test('every page sets its own canonical, not the homepage', () => {
     'a shared canonical would point the store at the wrong page');
 });
 
+test('the group host policy pages build with their own canonical and the contact', () => {
+  for (const [path, title] of [['privacy/groups', 'Privacy Policy — Citizen Infra Groups'], ['terms/groups', 'Terms of Service — Citizen Infra Groups']]) {
+    const page = readFileSync(`dist/${path}/index.html`, 'utf8');
+    assert.match(page, new RegExp(title));
+    assert.match(page, /hello@citizeninfra\.org/);
+    assert.doesNotMatch(page, /hello@citizen-infra\.org|noreply@/);
+    assert.match(page, new RegExp(`<link rel="canonical" href="https://citizeninfra\\.org/${path}">`));
+    assert.doesNotMatch(page, /\[CHECK|DRAFT for/, 'review markers must never reach the published page');
+  }
+});
+
 test('page styles use the single foundation rather than literal palette values', () => {
   const source = readFileSync('src/styles/site.css', 'utf8').replace(/\/\*[\s\S]*?\*\//g, '');
   assert.doesNotMatch(source, /#[0-9a-f]{3,8}\b/i);
