@@ -6,7 +6,7 @@ A static Astro website using the Open Index identity. Netlify builds `main` acco
 
 ## Develop and check
 
-Requires Node ≥22.12.
+Requires Node ≥22.23.4.
 
 ```sh
 npm ci
