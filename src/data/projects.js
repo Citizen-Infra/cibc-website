@@ -50,6 +50,14 @@ export const projects = [
     href: 'https://admin.citizeninfra.org',
   },
   {
+    id: 'groups',
+    purpose: 'Run a group together',
+    name: 'Citizen Infra Groups',
+    // From the host's own README (Citizen-Infra/group-host-deploy).
+    blurb: 'Each group is an ATProto account of its own, with no single owner. Members keep their own accounts and act through the roles they hold in the group. Starting a group needs an invite code from an operator.',
+    href: 'https://groups.citizeninfra.org',
+  },
+  {
     id: 'wiki',
     purpose: 'Explore the ideas and methods',
     name: 'Citizen Infra Wiki',
