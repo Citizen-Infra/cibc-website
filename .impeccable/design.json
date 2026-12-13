@@ -1,0 +1,270 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-13T14:36:54+00:00",
+  "title": "Design System: Citizen Infrastructure Builders Club",
+  "extensions": {
+    "colorMeta": {
+      "index-yellow": {
+        "role": "primary",
+        "displayName": "Index Yellow",
+        "canonical": "oklch(93.9% 0.180 109.4)",
+        "tonalRamp": [
+          "#0F0C00",
+          "#2B2700",
+          "#494500",
+          "#6A6600",
+          "#8B8800",
+          "#ACAC30",
+          "#CED075",
+          "#F2F4AF"
+        ]
+      },
+      "reference-blue": {
+        "role": "primary",
+        "displayName": "Reference Blue",
+        "canonical": "oklch(49.8% 0.253 266.7)",
+        "tonalRamp": [
+          "#03003E",
+          "#070D71",
+          "#152BA8",
+          "#2749E3",
+          "#4370FF",
+          "#6C9BFF",
+          "#99C4FF",
+          "#C9ECFF"
+        ]
+      },
+      "signal-coral": {
+        "role": "secondary",
+        "displayName": "Signal Coral",
+        "canonical": "oklch(71.9% 0.178 36.2)",
+        "tonalRamp": [
+          "#250000",
+          "#4E0000",
+          "#7B1700",
+          "#AA3004",
+          "#D25533",
+          "#EE8365",
+          "#FFAE95",
+          "#FFDAC6"
+        ]
+      },
+      "fresh-mint": {
+        "role": "tertiary",
+        "displayName": "Fresh Mint",
+        "canonical": "oklch(89.9% 0.112 168.2)",
+        "tonalRamp": [
+          "#001207",
+          "#002F1E",
+          "#005039",
+          "#007356",
+          "#339677",
+          "#6AB79B",
+          "#9BD9C1",
+          "#CCFBE8"
+        ]
+      },
+      "notice-paper": {
+        "role": "neutral",
+        "displayName": "Notice Paper",
+        "canonical": "oklch(98.5% 0.053 105.0)",
+        "tonalRamp": [
+          "#0D0C02",
+          "#272612",
+          "#454329",
+          "#656342",
+          "#868462",
+          "#A8A789",
+          "#CCCBB2",
+          "#F1F0DC"
+        ]
+      },
+      "index-ink": {
+        "role": "neutral",
+        "displayName": "Index Ink",
+        "canonical": "oklch(25.5% 0.048 258.7)",
+        "tonalRamp": [
+          "#060B15",
+          "#1C2534",
+          "#364356",
+          "#52627B",
+          "#72839E",
+          "#97A6BD",
+          "#BDCADE",
+          "#E5EFFF"
+        ]
+      },
+      "control-slate": {
+        "role": "neutral",
+        "displayName": "Control Slate",
+        "canonical": "oklch(50.3% 0.041 251.2)",
+        "tonalRamp": [
+          "#050C13",
+          "#1C2631",
+          "#364353",
+          "#526376",
+          "#728499",
+          "#97A7B9",
+          "#BDCBDA",
+          "#E5F0FC"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The club's full name on the front page."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "A reading page's title."
+      },
+      "heading": {
+        "displayName": "Heading",
+        "purpose": "Section titles."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Project names in the index."
+      },
+      "lead": {
+        "displayName": "Lead",
+        "purpose": "The front-page statement."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Reading text, 68ch."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Controls, navigation, supporting text; the smallest size used."
+      },
+      "mono": {
+        "displayName": "Mono",
+        "purpose": "Hostnames, code and technical values only."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "duration-fast",
+        "value": "120ms",
+        "purpose": "Button background transition; zero under reduced motion."
+      },
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Easing for state transitions."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "medium",
+        "value": "64rem"
+      },
+      {
+        "name": "narrow",
+        "value": "44rem"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The one main action in a group, e.g. Join the club.",
+      "html": "<a class=\"ds-btn-primary\" href=\"#\">Join the club</a>",
+      "css": ".ds-btn-primary { display: inline-flex; align-items: center; justify-content: center; min-height: 3.5rem; padding: 0.6875rem 1.25rem; border: 1.5px solid var(--cibc-color-action, #2545EF); border-radius: 0; background: var(--cibc-color-action, #2545EF); color: var(--cibc-color-on-action, #FFFFFF); font-family: var(--cibc-font-sans, 'Public Sans', system-ui, sans-serif); font-size: clamp(1.25rem, 1.2rem + 0.2vw, 1.375rem); font-weight: 600; line-height: 1.4; text-decoration: none; transition: background-color 120ms cubic-bezier(0.16, 1, 0.3, 1); } .ds-btn-primary:hover { background: var(--cibc-color-action-hover, #1832CA); border-color: var(--cibc-color-action-hover, #1832CA); text-decoration: underline; } .ds-btn-primary:active { background: var(--cibc-color-action-active, #122695); } .ds-btn-primary:focus-visible { outline: 3px solid var(--cibc-color-focus, #14233A); outline-offset: 3px; }"
+    },
+    {
+      "name": "Outline Button",
+      "kind": "button",
+      "refersTo": "button-outline",
+      "description": "A secondary action beside the primary one, e.g. Support.",
+      "html": "<a class=\"ds-btn-outline\" href=\"#\">Support</a>",
+      "css": ".ds-btn-outline { display: inline-flex; align-items: center; justify-content: center; min-height: 3.5rem; padding: 0.6875rem 1.25rem; border: 1.5px solid currentColor; border-radius: 0; background: transparent; color: var(--cibc-color-text, #14233A); font-family: var(--cibc-font-sans, 'Public Sans', system-ui, sans-serif); font-size: clamp(1.25rem, 1.2rem + 0.2vw, 1.375rem); font-weight: 600; line-height: 1.4; text-decoration: none; } .ds-btn-outline:hover { background: var(--cibc-color-surface-subtle, #FFFDD4); text-decoration: underline; } .ds-btn-outline:focus-visible { outline: 3px solid var(--cibc-color-focus, #14233A); outline-offset: 3px; }"
+    },
+    {
+      "name": "Header Navigation",
+      "kind": "nav",
+      "refersTo": null,
+      "description": "Wordmark at left, outline then primary action at right, over a 1px ink rule.",
+      "html": "<header class=\"ds-header\"><a class=\"ds-wordmark\" href=\"#\">CIBC</a><nav class=\"ds-nav\"><a class=\"ds-nav-outline\" href=\"#\">Support</a><a class=\"ds-nav-primary\" href=\"#\">Join the club</a></nav></header>",
+      "css": ".ds-header { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 2rem; padding: 1.375rem 2rem; background: var(--cibc-color-page, #F4F44D); color: var(--cibc-color-text, #14233A); border-bottom: 1px solid currentColor; font-family: var(--cibc-font-sans, 'Public Sans', system-ui, sans-serif); } .ds-wordmark { font-size: clamp(2rem, 1.75rem + 0.7vw, 2.375rem); font-weight: 700; letter-spacing: -0.03em; line-height: 1; color: inherit; text-decoration: none; } .ds-wordmark:hover { text-decoration: underline; } .ds-nav { display: flex; gap: 1.75rem; } .ds-nav a { display: inline-flex; align-items: center; min-height: 3.5rem; padding: 0.6875rem 1.25rem; border: 1.5px solid currentColor; font-size: 1.25rem; font-weight: 600; text-decoration: none; color: inherit; } .ds-nav .ds-nav-primary { background: var(--cibc-color-action, #2545EF); border-color: var(--cibc-color-action, #2545EF); color: #FFFFFF; } .ds-nav a:hover { text-decoration: underline; } .ds-header a:focus-visible { outline: 3px solid var(--cibc-color-focus, #14233A); outline-offset: 3px; }"
+    },
+    {
+      "name": "Project Index Entry",
+      "kind": "custom",
+      "refersTo": "project-index-entry",
+      "description": "Signature: a ruled entry on the blue field; project name as a link, purpose as a native disclosure.",
+      "html": "<div class=\"ds-index\"><div class=\"ds-index-entry\"><h3><a href=\"#\">Avails</a></h3><details><summary>Arrange a meeting</summary><p>ATProto-powered group scheduling.</p></details></div></div>",
+      "css": ".ds-index { padding: 1.5rem 2rem; background: var(--cibc-color-surface-strong, #2545EF); color: var(--cibc-color-on-surface-strong, #FFFFFF); font-family: var(--cibc-font-sans, 'Public Sans', system-ui, sans-serif); } .ds-index-entry { border-top: 1px solid currentColor; padding: 0.5625rem 0 0.75rem; } .ds-index-entry h3 { margin: 0; font-size: clamp(1.75rem, 1.625rem + 0.3vw, 1.875rem); font-weight: 600; line-height: 1.15; letter-spacing: -0.02em; } .ds-index-entry a { color: var(--cibc-color-link-inverse, #FFFFFF); text-underline-offset: 0.2em; text-decoration-thickness: 1.5px; } .ds-index-entry a:hover { color: var(--cibc-color-link-inverse-hover, #F4F44D); text-decoration-thickness: 3px; } .ds-index-entry details { margin-top: 0.3125rem; font-size: clamp(1.25rem, 1.2rem + 0.2vw, 1.375rem); line-height: 1.25; } .ds-index-entry summary { cursor: pointer; } .ds-index-entry summary:hover { color: var(--cibc-color-link-inverse-hover, #F4F44D); text-decoration: underline; } .ds-index-entry p { margin: 0.75rem 0 0.5rem; line-height: 1.4; } .ds-index :focus-visible { outline: 3px solid var(--cibc-color-focus-inverse, #F4F44D); outline-offset: 3px; }"
+    },
+    {
+      "name": "Route Row",
+      "kind": "custom",
+      "refersTo": "route-row",
+      "description": "A ruled way-in on the coral field: link plus one-line description.",
+      "html": "<ul class=\"ds-routes\"><li><a href=\"#\">Telegram</a><p>The community conversation.</p></li></ul>",
+      "css": ".ds-routes { margin: 0; padding: 1.5rem 2rem; list-style: none; background: var(--cibc-color-surface-warm, #FF744E); color: var(--cibc-color-on-surface-warm, #14233A); font-family: var(--cibc-font-sans, 'Public Sans', system-ui, sans-serif); font-size: clamp(1.25rem, 1.2rem + 0.2vw, 1.375rem); } .ds-routes li { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr)); gap: 1.5rem; padding: 1rem 0; border-top: 1px solid currentColor; } .ds-routes a { color: inherit; font-weight: 600; text-underline-offset: 0.2em; text-decoration-thickness: 1.5px; } .ds-routes a:hover { text-decoration-thickness: 3px; } .ds-routes p { margin: 0; } .ds-routes a:focus-visible { outline: 3px solid var(--cibc-color-focus-on-vivid, #14233A); outline-offset: 3px; }"
+    },
+    {
+      "name": "Policy Table",
+      "kind": "custom",
+      "refersTo": "policy-table-cell",
+      "description": "A table on a reading page, inside a labelled scroll region when wide.",
+      "html": "<div class=\"ds-table-wrap\" role=\"region\" aria-label=\"Permissions\" tabindex=\"0\"><table class=\"ds-table\"><tr><th>Permission</th><th>Why</th></tr><tr><td>storage</td><td>Keeps your settings on this device.</td></tr></table></div>",
+      "css": ".ds-table-wrap { overflow-x: auto; padding: 1rem; background: var(--cibc-color-surface-subtle, #FFFDD4); } .ds-table { border-collapse: collapse; width: 100%; min-width: 28rem; font-family: var(--cibc-font-sans, 'Public Sans', system-ui, sans-serif); font-size: clamp(1.25rem, 1.2rem + 0.2vw, 1.375rem); color: var(--cibc-color-text, #14233A); } .ds-table th, .ds-table td { text-align: left; vertical-align: top; padding: 0.75rem 1rem; border: 1px solid var(--cibc-color-control-border, #53667B); } .ds-table th { background: var(--cibc-color-surface, #FFFFFF); } .ds-table-wrap:focus-visible { outline: 3px solid var(--cibc-color-focus, #14233A); outline-offset: 3px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Open Index",
+    "overview": "The site reads like a public index: a short statement of who the club is, then a list you scan and pick from, then the ways in. Each part sits on its own full-width coloured field (yellow for the club, blue for the tools, coral for taking part, mint for the footer), so the page's structure is visible before a word is read. Type is large everywhere, including small print, and words do the work that icons and illustrations do elsewhere.",
+    "keyCharacteristics": [
+      "Full-bleed colour fields as the section system; no cards, no shadows.",
+      "Ruled lists (a 1px rule in the current text colour) for every index of items.",
+      "Large type throughout: nothing below the 20px-equivalent floor.",
+      "Blunt, plain controls: square corners, solid fill or one outline, underlined links.",
+      "Everything works without JavaScript; disclosures are native `details`/`summary`."
+    ],
+    "rules": [
+      {
+        "name": "The Field Pairing Rule",
+        "body": "Every coloured field uses its own tested text and focus pairing: white text, white links and a yellow focus ring on blue; Index Ink text and the dark vivid-field focus on coral and mint. Never put the ordinary blue link, or white text, on coral or mint.",
+        "section": "colors"
+      },
+      {
+        "name": "The Whole Field Rule",
+        "body": "Brand colours fill whole sections edge to edge. They are not used as small accents, borders, badges or tints of themselves.",
+        "section": "colors"
+      },
+      {
+        "name": "The No Small Print Rule",
+        "body": "The smallest text on any page, legal text and footers included, is the label size (20–22px equivalent). Sizes are rem-based so browser text settings scale them.",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat Field Rule",
+        "body": "If something needs separating, give it a rule or its own field, never a shadow or a raised card.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do take every value from the pinned `@citizen-infra/design-system` tokens (`--cibc-*`), and change values upstream, not here.",
+      "Do give each new section its own full-bleed field with that field's text and focus pairing.",
+      "Do list items as ruled rows with a 1px rule in the current text colour.",
+      "Do keep every control at least 56px tall, with square corners and a visible 3px focus ring.",
+      "Do use native HTML (`details`/`summary`, links, buttons) so everything works without JavaScript.",
+      "Do check forced-colours mode: buttons and rules fall back to `CanvasText`, focus to `Highlight`."
+    ],
+    "donts": [
+      "Don't use gradients, glassy cards, soft shadows, hero illustrations or icon feature grids.",
+      "Don't box items in rounded cards; use ruled lists and fields.",
+      "Don't set any text below the label size (20px equivalent), including legal text and captions.",
+      "Don't bring back the earlier clay, cream and sage brand kit.",
+      "Don't put white text or the ordinary blue link on coral or mint.",
+      "Don't add a dark theme unless the design system defines one for the website."
+    ]
+  }
+}
