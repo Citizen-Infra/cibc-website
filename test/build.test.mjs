@@ -59,10 +59,10 @@ test('semantic normal, hover, active and focus roles reach the build', () => {
   assert.match(styles, /forced-colors/);
 });
 
-test('all seven projects render, including Book Power and Dear Neighbors', () => {
+test('all eight projects render, including Book Power and Dear Neighbors', () => {
   const h = html();
   for (const name of ['Avails', 'Allotment', 'My Community', 'Dear Neighbors',
-    'Community Admin', 'Citizen Infra Wiki', 'Book Power']) {
+    'Community Admin', 'Citizen Infra Groups', 'Citizen Infra Wiki', 'Book Power']) {
     assert.ok(h.includes(name), `${name} must appear in the grid`);
   }
   assert.match(h, /href="https:\/\/bookpower\.org"/,
@@ -150,17 +150,17 @@ test('the homepage has one main landmark, one H1, and unique IDs', () => {
   assert.match(h, /href="#main"/);
 });
 
-test('all seven projects have direct links and native description disclosures without script', () => {
+test('all eight projects have direct links and native description disclosures without script', () => {
   const h = html();
   const index = h.match(/<ul class="project-list">([\s\S]*?)<\/ul>/)?.[1];
   assert.ok(index);
-  assert.equal((index.match(/<li>/g) || []).length, 7);
+  assert.equal((index.match(/<li>/g) || []).length, 8);
   for (const project of projects) {
     assert.ok(index.includes(`href="${project.href}">${project.name}</a>`));
     assert.ok(index.includes(`aria-describedby="project-${project.id}">${project.purpose}</summary>`));
     assert.ok(index.includes(project.blurb));
   }
-  assert.equal((index.match(/<details class="project-details">/g) || []).length, 7);
+  assert.equal((index.match(/<details class="project-details">/g) || []).length, 8);
   assert.doesNotMatch(h, /<script|role="tab|data-tool-guide|example-avails|availability-table|Illustrative availability|not a real draw/);
 });
 
